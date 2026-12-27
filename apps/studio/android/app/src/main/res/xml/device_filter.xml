@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- WCH CH340 / CH341 / CH9102 (0x1A86 = 6790) -->
+    <usb-device vendor-id="6790" product-id="29987" /> <!-- CH340 0x7523 -->
+    <usb-device vendor-id="6790" product-id="21795" /> <!-- CH341 0x5523 -->
+    <usb-device vendor-id="6790" product-id="21971" /> <!-- CH9102 0x55D3 -->
+    <usb-device vendor-id="6790" product-id="21972" /> <!-- CH343 0x55D4 -->
+
+    <!-- Silicon Labs CP210x (0x10C4 = 4292) -->
+    <usb-device vendor-id="4292" product-id="60000" /> <!-- CP2102/CP2104 0xEA60 -->
+    <usb-device vendor-id="4292" product-id="60016" /> <!-- CP2105 0xEA70 -->
+    <usb-device vendor-id="4292" product-id="60017" /> <!-- CP2108 0xEA71 -->
+
+    <!-- FTDI FT232R / FT2232 / FT232H / FT231X (0x0403 = 1027) -->
+    <usb-device vendor-id="1027" product-id="24577" /> <!-- FT232R 0x6001 -->
+    <usb-device vendor-id="1027" product-id="24592" /> <!-- FT2232 0x6010 -->
+    <usb-device vendor-id="1027" product-id="24596" /> <!-- FT232H 0x6014 -->
+    <usb-device vendor-id="1027" product-id="24597" /> <!-- FT231X 0x6015 -->
+
+    <!-- Arduino LLC (0x2341 = 9025) - Uno, Mega, Nano, UNO R4 Minima & WiFi -->
+    <usb-device vendor-id="9025" product-id="67" />   <!-- Uno Rev3 0x0043 -->
+    <usb-device vendor-id="9025" product-id="1" />    <!-- Uno (legacy) 0x0001 -->
+    <usb-device vendor-id="9025" product-id="66" />   <!-- Mega 2560 Rev3 0x0042 -->
+    <usb-device vendor-id="9025" product-id="16" />   <!-- Mega 2560 0x0010 -->
+    <usb-device vendor-id="9025" product-id="105" />  <!-- UNO R4 Minima 0x0069 -->
+    <usb-device vendor-id="9025" product-id="4098" /> <!-- UNO R4 WiFi 0x1002 -->
+    <usb-device vendor-id="9025" />                   <!-- Fallback for other Arduino VID 0x2341 -->
+
+    <!-- Espressif Native USB-Serial/JTAG & CDC (0x303A = 12346) -->
+    <usb-device vendor-id="12346" product-id="4097" /> <!-- ESP32-S2/S3/C3/C6 USB JTAG/Serial 0x1001 -->
+    <usb-device vendor-id="12346" product-id="2" />    <!-- ESP32-S2 CDC 0x0002 -->
+    <usb-device vendor-id="12346" />                   <!-- Fallback for other Espressif VID 0x303A -->
+</resources>

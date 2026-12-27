@@ -1,0 +1,24 @@
+appId: com.sparkbridge.studio
+productName: SparkBridge Studio
+directories:
+  output: release
+files:
+  - main.cjs
+  - preload.cjs
+extraResources:
+  - from: ../studio/dist
+    to: studio
+win:
+  target:
+    - nsis
+    - portable
+mac:
+  category: public.app-category.developer-tools
+  target:
+    - dmg
+    - zip
+linux:
+  category: Development
+  target:
+    - AppImage
+    - deb

@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Builds & outputs
+dist/
+build/
+coverage/
+release/
+apps/desktop/release/
+apps/studio/android/app/build/
+apps/studio/android/.gradle/
+apps/studio/android/local.properties
+apps/studio/ios/App/Pods/
+apps/studio/ios/App/build/
+*.apk
+*.aab
+*.ipa
+*.dmg
+*.AppImage
+*.deb
+*.exe
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.keystore
+*.jks
+
+# Logs & OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Push manually with 'gh auth refresh -s workflow' if desired
+.github/workflows/
+

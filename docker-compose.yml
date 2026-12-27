@@ -1,0 +1,12 @@
+services:
+  compiler-api:
+    build:
+      context: ./services/compiler-api
+      dockerfile: Dockerfile
+    container_name: sparkbridge-compiler-api
+    ports:
+      - "4000:4000"
+    environment:
+      - PORT=4000
+      - MOCK_COMPILER=false
+    restart: unless-stopped

@@ -1,0 +1,26 @@
+{
+  "name": "sparkbridge-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SparkBridge Studio monorepo — visual hardware control studio, compiler API, and shared protocol.",
+  "workspaces": [
+    "packages/*",
+    "services/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev:studio",
+    "dev:compiler": "npm run dev --workspace=services/compiler-api --if-present",
+    "dev:studio": "npm run dev --workspace=apps/studio --if-present",
+    "dev:desktop": "npm run start --prefix apps/desktop",
+    "build": "npm run build --workspaces --if-present",
+    "build:desktop:win": "npm run build --workspace=apps/studio && npm run dist:win --prefix apps/desktop",
+    "build:desktop:mac": "npm run build --workspace=apps/studio && npm run dist:mac --prefix apps/desktop",
+    "build:desktop:linux": "npm run build --workspace=apps/studio && npm run dist:linux --prefix apps/desktop",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

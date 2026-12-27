@@ -1,0 +1,17 @@
+{
+  "name": "@sparkbridge/desktop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cross-platform Electron desktop wrapper for SparkBridge Studio (Windows, macOS, Linux).",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win --publish never",
+    "dist:mac": "electron-builder --mac --publish never",
+    "dist:linux": "electron-builder --linux --publish never"
+  },
+  "devDependencies": {
+    "electron": "^35.1.5",
+    "electron-builder": "^25.1.8"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "SparkBridge Studio",
+  "short_name": "SparkBridge",
+  "description": "Cross-device IDE, compiler API, and visual hardware control studio for Arduino, ESP32, and ESP8266.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "categories": ["developer", "utilities", "education"]
+}
